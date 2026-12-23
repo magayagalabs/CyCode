@@ -1,7 +1,7 @@
-<h1 align="center">CyCode</h1>
-<h3 align="center">"Alone, Live, and Great"</h3>
+# CyCode
+### Alone, Live, and Great
 
-CyCode (formerly known as Studios Code and the word being a portmanteau of "Cyril Code") is an HTML editor, Markdown editor, and WYSIWYG editor with a primary focus on web development. It is written in **HTML**, **CSS**, and **JavaScript**. It was created and developed on December 23, 2021, by Cyril John Magayaga.
+**CyCode** (formerly known as Studios Code and the word being a portmanteau of **"Cyril Code"**) is an HTML editor, Markdown editor, and WYSIWYG editor with a primary focus on web development. It is written in **HTML**, **CSS**, and **JavaScript**. It was created and developed on December 23, 2021, by Cyril John Magayaga.
 
 > [!WARNING]
 > **Strict No LLM / No AI Policy**. No LLMs for issues. No LLMs for pull requests. 
@@ -17,58 +17,6 @@ CyCode (formerly known as Studios Code and the word being a portmanteau of "Cyri
 | Windows | Linux (Linux Distros) | macOS |
 |:-------:|:---------------------:|:-----:|
 |Yes      |Yes                    |Yes    |
-
-# 😁 Quick Start
-
-Several quick start options are available:
-
-* [`Download the latest release`](https://github.com/Magayaga/CyCode/archive/v2.0.5.zip)
-* Clone the repo:
-
-  * Git: `git clone https://github.com/Magayaga/CyCode.git`
-  * GitHub Desktop: `gh repo clone Magayaga/CyCode`
-  * Windows:
-
-    * Step 1: [`Download the latest release`](https://github.com/Magayaga/CyCode/archive/v2.0.6.zip)
-    * Step 2: Open File Explorer and find the compressed folder.
-    * Step 3: To unzip the entire folder, right-click to select **Extract All**, and then follow the instructions. You can also select **Extract All** from the command ribbon.
-    * Step 4: To decompress a single file or folder, double-click the compressed folder to open it. Then, drag or copy the item from the compressed folder to a new location.
-
-## 🏗️ Build CyCode
-
-```shell
-# Download the CyCode
-$ git clone https://github.com/Magayaga/CyCode.git
-
-# Change directory
-$ cd CyCode
-
-# Install all packages in npm
-$ npm install
-
-# Build and run a electron framework application
-$ npm run cycode
-
-```
-
-## 📄 Documentation of CyCode (Vanilla TypeScript)
-
-Change directory, download, and npm:
-```shell
-$ cd docs\vanilla-typescript
-$ npm install
-$ npm run start
-```
-
-## 📦 Installing CyCode
-You can install this package with `npm`.
-
-
-```shell
-# Could it be an older or newer version?
-npm install --save-dev electron
-npm install --save-dev electron-packager
-```
 
 ## License
 Copyright ©2021-2026 Cyril John Magayaga. All rights reserved.
